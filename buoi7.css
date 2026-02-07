@@ -1,0 +1,63 @@
+body {
+    background-color: #c3e7dd;
+    overflow:scroll;
+    width:auto;
+    height:100vh;
+}
+header {
+    text-align: center;
+    padding: 20px;
+    background-color: rgb(206, 82, 82) ;
+}
+nav ul {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    justify-content: space-between; 
+    margin: 0;
+}
+nav li {
+    flex: 1; 
+    text-align: center; 
+}
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 10px 20px; 
+    display: block;
+}
+a:hover {
+    color:black
+}
+nav {
+    background-color: #24016a;
+    color: white;
+    padding: 10px;
+    border-bottom: 4px solid #46c9e0;
+}
+
+main {
+    display: flex;
+    padding: 3px;
+    gap: 20px;
+    padding-top: 20px ;   
+}
+.taolahai {
+    flex: 3;
+    background-color:white ;
+    padding: 15px;
+    border: 1px solid #ccc;
+}
+aside {
+    flex: 1;
+    background-color: white;
+    padding: 15px;
+    border: 1px solid #ccc;
+}
+.anhfounder {
+    background-color: rgb(70, 248, 64)  ;
+    padding: 50px;
+    text-align: center;
+    font-size: 16px;
+    color: #333;
+}
